@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Weather App</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🌤️</text></svg>">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <main class="app">
+        <header class="top">
+            <h1>Weather App</h1>
+            <p class="sub">Fast • clean • smooth • Open-Meteo</p>
+        </header>
+
+        <section class="controls">
+            <div class="search">
+                <input id="q" list="cities" placeholder="Type a city…" autocomplete="off" />
+                <datalist id="cities"></datalist>
+                <button id="go" class="btn">Search</button>
+            </div>
+            <div class="actions">
+                <button id="loc" class="btn ghost">My location</button>
+                <button id="unit" class="btn ghost">°C</button>
+            </div>
+        </section>
+
+        <section class="card current" id="current">
+            <div class="left">
+                <div class="place" id="place">
+                   <span class="loc-icon">📍</span> <span id="place-text">—</span>
+                </div>
+                <div class="desc" id="desc">—</div>
+                <div class="meta" id="meta">—</div>
+            </div>
+            <div class="right">
+                <div class="icon" id="icon">⛅</div>
+                <div class="temp" id="temp">—°</div>
+            </div>
+            <div class="shine"></div>
+        </section>
+
+        <h2 class="h2">5-day forecast</h2>
+        <section class="forecast" id="list"></section>
+        <footer class="foot" id="status">Ready</footer>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
